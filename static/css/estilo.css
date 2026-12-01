@@ -112,7 +112,7 @@ button:hover, .btn:hover {
     background-color: #633868;
 }
 
-/* Vitrine de Discos com o disco saindo para fora da capa */
+
 .catalogo-grid {
     display: grid;
     grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
